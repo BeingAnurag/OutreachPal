@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+python-multipart
+pydantic
+google-api-python-client
+google-auth
+google-auth-oauthlib
+openpyxl

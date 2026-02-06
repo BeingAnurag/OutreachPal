@@ -1,0 +1,7 @@
+{
+  "id": "default",
+  "name": "Default Template",
+  "subject": "Hello {{name}}",
+  "html": "<p>Hi {{name}},</p><p>I hope you're well. I wanted to reach out about opportunities at {{company}}.</p><p>Best,<br/>Your Name</p>",
+  "updated_at": "2026-02-06T00:00:00Z"
+}

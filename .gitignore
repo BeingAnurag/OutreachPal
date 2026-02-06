@@ -1,0 +1,40 @@
+# Node
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+node_modules/
+.next/
+
+# Python
+backend/__pycache__/
+backend/**/*.pyc
+backend/.venv/
+__pycache__/
+*.pyc
+.venv/
+backend/.env
+backend/.env.*
+backend/storage/resumes/
+backend/storage/logs/
+backend/storage/outbox/
+backend/storage/tmp/
+backend/storage/history.json
+backend/storage/resume.json
+
+# OAuth / credentials
+backend/.env
+backend/credentials/gmail_oauth.json
+backend/token.json
+backend/credentials/
+
+# Environment / secrets
+.env
+.env.local
+backend/.env
+backend/credentials/
+backend/credentials/*.json
+backend/token.json
+
+# OS
+.DS_Store
+Thumbs.db
